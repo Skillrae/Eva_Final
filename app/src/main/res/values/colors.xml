@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="negro">#FF000000</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="rojo_oscuro">#8B0000</color>
+    <color name="morado_primario">#8E24AA</color>
+    <color name="azul_calypso">#007A99</color>
+    <color name="verde_vibrante">#43A047</color>
+    <color name="amarillo">#FFEB3B</color>
+    <color name="naranja">#FF9800</color>
+    <color name="rojo_franja">#CC0000</color>
+    <color name="plateado">#C0C0C0</color>
+    <color name="gris_oscuro">#A9A9A9</color>
+    <color name="transparente">#00000000</color>
+    <color name="android_green">#3DDC84</color>
+    <color name="grid_line_white">#33FFFFFF</color>
+    <color name="shadow_black">#44000000</color>
+</resources>

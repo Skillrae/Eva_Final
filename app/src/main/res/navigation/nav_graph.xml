@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listaFragment">
+
+    <fragment
+        android:id="@+id/listaFragment"
+        android:name="com.example.evafinal.ui.fragments.ListaFragment"
+        android:label="Lista de Videojuegos"
+        tools:layout="@layout/fragment_lista">
+        <action
+            android:id="@+id/action_listaFragment_to_detalleFragment"
+            app:destination="@id/detalleFragment" />
+        <action
+            android:id="@+id/action_listaFragment_to_formularioFragment"
+            app:destination="@id/formularioFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="com.example.evafinal.ui.fragments.DetalleFragment"
+        android:label="Detalle del Videojuego"
+        tools:layout="@layout/fragment_detalle">
+        <argument
+            android:name="videojuegoId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/formularioFragment"
+        android:name="com.example.evafinal.ui.fragments.FormularioFragment"
+        android:label="Formulario de Contacto"
+        tools:layout="@layout/fragment_formulario" />
+</navigation>

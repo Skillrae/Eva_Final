@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Eva Final Videojuegos</string>
+    <string name="bienvenida_titulo">¡BIENVENIDO A LA\nZONA GAMER!</string>
+    <string name="boton_comenzar">¿Comenzamos?</string>
+    <string name="desc_imagen_bienvenida">Imagen de Bienvenida Zona Gamer</string>
+    <string name="title_lista">Catálogo de Juegos</string>
+    <string name="hint_buscar">Buscar videojuego...</string>
+    <string name="desc_fab_contacto">Contacto</string>
+    <string name="lanzamiento_prefix">Lanzamiento: </string>
+    <string name="title_detalle">Detalles del Juego</string>
+    <string name="desc_imagen_detalle">Imagen del Videojuego</string>
+    <string name="fecha_detalle_prefix">Fecha de Lanzamiento: %1$s</string>
+    <string name="title_formulario">Contacto</string>
+    <string name="enviar_comentario">Enviar Comentario</string>
+    <string name="nombre_hint">Tu Nombre</string>
+    <string name="email_hint">Correo Electrónico</string>
+    <string name="mensaje_hint">Mensaje o sugerencia</string>
+    <string name="form_titulo">Formulario de Contacto</string>
+</resources>
